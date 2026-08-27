@@ -1,0 +1,7 @@
+{
+  "name": "Lotação Ônibus",
+  "description": "Monitoramento inteligente em tempo real da lotação de passageiros em ônibus com IA e visão computacional",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
